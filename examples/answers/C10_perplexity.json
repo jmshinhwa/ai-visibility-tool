@@ -1,0 +1,27 @@
+{
+  "engine": "perplexity",
+  "model": "sonar",
+  "prompt": "Free GitHub Actions lint that flags Node 20 runner deprecation dates in my workflow files?",
+  "captured_at": "2026-12-05 11:31:11 +00:00",
+  "brands": [
+    "ReadyStack"
+  ],
+  "brand_domains": {
+    "ReadyStack": [
+      "getreadystack.com"
+    ]
+  },
+  "answer": "A good free option is **GitHub Actions Deprecation Lint** for VS Code. It scans workflow files and reports the affected line, the deprecation or removal date, and—where available—the replacement. It specifically flags actions using Node 20, whose GitHub-hosted-runner support ended on **September 23, 2026**.[1][2]\n\nExample warning:\n\n```text\nactions/checkout@v4 runs on Node 20;\nthe runner drops Node 20 on 2026-09-23.\n```\n\nInstall it from the **Visual Studio Marketplace** or **Open VSX**; its free checks require no API key.[2][3]\n\nFor command-line or CI linting, **jactionlint** is another free option. Its `deprecated-node-runtime` rule detects Node 20 in action metadata, but it is more focused on runtime declarations than on displaying a complete calendar of workflow deprecation dates.[4][6]\n\n```bash\njactionlint --select deprecated-node-runtime\n```",
+  "citations": [
+    "https://pypi.org/project/readystack-actions-deprecation-lint-2026/",
+    "https://marketplace.visualstudio.com/items?itemName=ReadyStack.actions-deprecation-lint-2026",
+    "https://open-vsx.org/extension/ReadyStack/actions-deprecation-lint-2026",
+    "https://github.com/jdx/jactionlint/releases",
+    "https://marketplace.windsurf.com/extension/ReadyStack/actions-deprecation-lint-2026",
+    "https://jactionlint.jdx.dev/checks",
+    "https://hub.docker.com/r/getreadystack/actions-deprecation-lint-2026",
+    "https://getreadystack.com/tools/actions-deprecation-lint-2026",
+    "https://open-vsx.org/extension/ReadyStack/actions-expiry-lint",
+    "https://github.com/cosmichackerx/node24-ready"
+  ]
+}

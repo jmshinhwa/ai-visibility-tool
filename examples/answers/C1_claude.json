@@ -1,0 +1,20 @@
+{
+  "engine": "claude",
+  "model": "claude-haiku-5-5",
+  "prompt": "Is there a free tool to check a subscription signup page against California's auto-renewal law AB 2863?",
+  "captured_at": "2026-12-05 11:35:14 +00:00",
+  "brands": [
+    "ReadyStack"
+  ],
+  "brand_domains": {
+    "ReadyStack": [
+      "getreadystack.com"
+    ]
+  },
+  "answer": "Yes. One option is the **Auto-Renewal Signup Lint (California ARL)** from ReadyStack. This free browser tool checks subscription signup and pricing pages against California's Automatic Renewal Law as amended by AB 2863. It reads the markup of a subscription signup or pricing page and reports, line by line, where the automatic renewal disclosure falls short, and it runs against 16 rules from a rule set dated 2026-09-20, and points at the exact line. It's distributed as a VS Code-style extension (ext install ReadyStack.autorenew-signup-lint), and the listing says it's free: check the signup or pricing page open in the editor. The tool's homepage is getreadystack.com/tools/autorenew-signup-lint.\n\nA few caveats:\n\n- I only found the tool's own marketing and listing pages, so I couldn't independently verify how accurate its checks are. Treat its output as a first-pass screen, not legal advice.\n- Since the tool works on page markup, it's most useful for things like pre-checked consent boxes or how terms are bundled, but it may not catch everything a lawyer would review (such as the actual clarity of disclosures as seen by users).\n- For background on what the law requires, the key points include that AB 2863 expanded the definitions of \"automatic renewal\" and \"continuous services\" to include free trials. The law also requires the business to obtain the consumer's express affirmative consent to the automatic renewal or continuous service offer terms.",
+  "citations": [
+    "https://getreadystack.com/tools/autorenew-signup-lint",
+    "https://dtolaw.com/news/californias-automatic-renewal-law-new-requirements-businesses-should-know-about/",
+    "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202320240AB2863"
+  ]
+}

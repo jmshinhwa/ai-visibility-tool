@@ -1,0 +1,172 @@
+{
+  "answers": [
+    {
+      "file": "C10_perplexity.json",
+      "engine": "perplexity",
+      "model": "sonar",
+      "prompt": "Free GitHub Actions lint that flags Node 20 runner deprecation dates in my workflow files?",
+      "captured_at": "2026-12-05 11:31:11 +00:00",
+      "answer": "A good free option is **GitHub Actions Deprecation Lint** for VS Code. It scans workflow files and reports the affected line, the deprecation or removal date, and—where available—the replacement. It specifically flags actions using Node 20, whose GitHub-hosted-runner support ended on **September 23, 2026**.[1][2]\n\nExample warning:\n\n```text\nactions/checkout@v4 runs on Node 20;\nthe runner drops Node 20 on 2026-09-23.\n```\n\nInstall it from the **Visual Studio Marketplace** or **Open VSX**; its free checks require no API key.[2][3]\n\nFor command-line or CI linting, **jactionlint** is another free option. Its `deprecated-node-runtime` rule detects Node 20 in action metadata, but it is more focused on runtime declarations than on displaying a complete calendar of workflow deprecation dates.[4][6]\n\n```bash\njactionlint --select deprecated-node-runtime\n```",
+      "brands_found": [],
+      "tracked_brands": [
+        {
+          "brand": "ReadyStack",
+          "named": false,
+          "cited": true,
+          "citation_urls": [
+            "https://getreadystack.com/tools/actions-deprecation-lint-2026"
+          ]
+        }
+      ],
+      "citations": [
+        {
+          "url": "https://pypi.org/project/readystack-actions-deprecation-lint-2026/",
+          "domain": "pypi.org"
+        },
+        {
+          "url": "https://marketplace.visualstudio.com/items?itemName=ReadyStack.actions-deprecation-lint-2026",
+          "domain": "marketplace.visualstudio.com"
+        },
+        {
+          "url": "https://open-vsx.org/extension/ReadyStack/actions-deprecation-lint-2026",
+          "domain": "open-vsx.org"
+        },
+        {
+          "url": "https://github.com/jdx/jactionlint/releases",
+          "domain": "github.com"
+        },
+        {
+          "url": "https://marketplace.windsurf.com/extension/ReadyStack/actions-deprecation-lint-2026",
+          "domain": "marketplace.windsurf.com"
+        },
+        {
+          "url": "https://jactionlint.jdx.dev/checks",
+          "domain": "jactionlint.jdx.dev"
+        },
+        {
+          "url": "https://hub.docker.com/r/getreadystack/actions-deprecation-lint-2026",
+          "domain": "hub.docker.com"
+        },
+        {
+          "url": "https://getreadystack.com/tools/actions-deprecation-lint-2026",
+          "domain": "getreadystack.com"
+        },
+        {
+          "url": "https://open-vsx.org/extension/ReadyStack/actions-expiry-lint",
+          "domain": "open-vsx.org"
+        },
+        {
+          "url": "https://github.com/cosmichackerx/node24-ready",
+          "domain": "github.com"
+        }
+      ]
+    },
+    {
+      "file": "C1_claude.json",
+      "engine": "claude",
+      "model": "claude-haiku-5-5",
+      "prompt": "Is there a free tool to check a subscription signup page against California's auto-renewal law AB 2863?",
+      "captured_at": "2026-12-05 11:35:14 +00:00",
+      "answer": "Yes. One option is the **Auto-Renewal Signup Lint (California ARL)** from ReadyStack. This free browser tool checks subscription signup and pricing pages against California's Automatic Renewal Law as amended by AB 2863. It reads the markup of a subscription signup or pricing page and reports, line by line, where the automatic renewal disclosure falls short, and it runs against 16 rules from a rule set dated 2026-09-20, and points at the exact line. It's distributed as a VS Code-style extension (ext install ReadyStack.autorenew-signup-lint), and the listing says it's free: check the signup or pricing page open in the editor. The tool's homepage is getreadystack.com/tools/autorenew-signup-lint.\n\nA few caveats:\n\n- I only found the tool's own marketing and listing pages, so I couldn't independently verify how accurate its checks are. Treat its output as a first-pass screen, not legal advice.\n- Since the tool works on page markup, it's most useful for things like pre-checked consent boxes or how terms are bundled, but it may not catch everything a lawyer would review (such as the actual clarity of disclosures as seen by users).\n- For background on what the law requires, the key points include that AB 2863 expanded the definitions of \"automatic renewal\" and \"continuous services\" to include free trials. The law also requires the business to obtain the consumer's express affirmative consent to the automatic renewal or continuous service offer terms.",
+      "brands_found": [
+        "ReadyStack"
+      ],
+      "tracked_brands": [
+        {
+          "brand": "ReadyStack",
+          "named": true,
+          "cited": true,
+          "citation_urls": [
+            "https://getreadystack.com/tools/autorenew-signup-lint"
+          ]
+        }
+      ],
+      "citations": [
+        {
+          "url": "https://getreadystack.com/tools/autorenew-signup-lint",
+          "domain": "getreadystack.com"
+        },
+        {
+          "url": "https://dtolaw.com/news/californias-automatic-renewal-law-new-requirements-businesses-should-know-about/",
+          "domain": "dtolaw.com"
+        },
+        {
+          "url": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202320240AB2863",
+          "domain": "leginfo.legislature.ca.gov"
+        }
+      ]
+    }
+  ],
+  "domains": [
+    {
+      "domain": "getreadystack.com",
+      "citation_count": 2,
+      "counts_by_date": {
+        "2026-12-05": 2
+      }
+    },
+    {
+      "domain": "github.com",
+      "citation_count": 2,
+      "counts_by_date": {
+        "2026-12-05": 2
+      }
+    },
+    {
+      "domain": "open-vsx.org",
+      "citation_count": 2,
+      "counts_by_date": {
+        "2026-12-05": 2
+      }
+    },
+    {
+      "domain": "dtolaw.com",
+      "citation_count": 1,
+      "counts_by_date": {
+        "2026-12-05": 1
+      }
+    },
+    {
+      "domain": "hub.docker.com",
+      "citation_count": 1,
+      "counts_by_date": {
+        "2026-12-05": 1
+      }
+    },
+    {
+      "domain": "jactionlint.jdx.dev",
+      "citation_count": 1,
+      "counts_by_date": {
+        "2026-12-05": 1
+      }
+    },
+    {
+      "domain": "leginfo.legislature.ca.gov",
+      "citation_count": 1,
+      "counts_by_date": {
+        "2026-12-05": 1
+      }
+    },
+    {
+      "domain": "marketplace.visualstudio.com",
+      "citation_count": 1,
+      "counts_by_date": {
+        "2026-12-05": 1
+      }
+    },
+    {
+      "domain": "marketplace.windsurf.com",
+      "citation_count": 1,
+      "counts_by_date": {
+        "2026-12-05": 1
+      }
+    },
+    {
+      "domain": "pypi.org",
+      "citation_count": 1,
+      "counts_by_date": {
+        "2026-12-05": 1
+      }
+    }
+  ]
+}

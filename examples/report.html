@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AI Visibility Tool | Citation report</title>
+<style>
+* {box-sizing:border-box}
+body {margin:0;background:#f3f5f0;color:#172720;font:16px/1.55 system-ui,sans-serif}
+main {max-width:1060px;margin:auto;padding:clamp(18px,5vw,60px)}
+h1 {font-size:clamp(2rem,5vw,3.25rem);line-height:1.1;letter-spacing:-.04em;margin:0}
+h2 {font-size:1.25rem;margin:26px 0 10px} h3 {margin:0}
+.muted, header p {color:#455850}
+table {width:100%;border-collapse:collapse;background:#fff;text-align:left;font-size:.9rem}
+th,td {padding:9px 11px;border-bottom:1px solid #dbe4dd;vertical-align:top;overflow-wrap:anywhere}
+th {background:#dfece4;color:#183e2a}
+article {margin:12px 0;padding:16px;background:#fff;border:1px solid #dbe4dd;border-radius:8px}
+pre {white-space:pre-wrap;overflow-wrap:anywhere} summary {margin-top:12px;cursor:pointer}
+@media(max-width:520px) {th,td {padding:6px 5px}}
+</style>
+<main>
+<header><h1>AI Visibility Tool</h1>
+<p>Which brands were named and which sites were cited? &middot; 2 saved answers</p></header>
+<h2>Brand visibility by answer</h2><table><thead><tr><th scope="col">Captured</th><th scope="col">Engine</th><th scope="col">Answer file</th><th scope="col">Brand</th><th scope="col">Named</th><th scope="col">Cited</th></tr></thead><tbody><tr><td>2026-12-05</td><td>perplexity</td><td>C10_perplexity.json</td><td>ReadyStack</td><td>No</td><td>Yes</td></tr><tr><td>2026-12-05</td><td>claude</td><td>C1_claude.json</td><td>ReadyStack</td><td>Yes</td><td>Yes</td></tr></tbody></table>
+<h2>Citations by domain</h2><table><thead><tr><th scope="col">Domain</th><th scope="col">Citations</th><th scope="col">Captured dates and counts</th></tr></thead><tbody><tr><td>getreadystack.com</td><td>2</td><td>2026-12-05 (2)</td></tr><tr><td>github.com</td><td>2</td><td>2026-12-05 (2)</td></tr><tr><td>open-vsx.org</td><td>2</td><td>2026-12-05 (2)</td></tr><tr><td>dtolaw.com</td><td>1</td><td>2026-12-05 (1)</td></tr><tr><td>hub.docker.com</td><td>1</td><td>2026-12-05 (1)</td></tr><tr><td>jactionlint.jdx.dev</td><td>1</td><td>2026-12-05 (1)</td></tr><tr><td>leginfo.legislature.ca.gov</td><td>1</td><td>2026-12-05 (1)</td></tr><tr><td>marketplace.visualstudio.com</td><td>1</td><td>2026-12-05 (1)</td></tr><tr><td>marketplace.windsurf.com</td><td>1</td><td>2026-12-05 (1)</td></tr><tr><td>pypi.org</td><td>1</td><td>2026-12-05 (1)</td></tr></tbody></table>
+<h2>Saved answers and sources</h2><article>
+<h3>perplexity · sonar</h3>
+<p class="muted">2026-12-05 11:31:11 +00:00 · C10_perplexity.json</p>
+<p>Free GitHub Actions lint that flags Node 20 runner deprecation dates in my workflow files?</p>
+<p><strong>Brands found</strong> None</p>
+<table><thead><tr><th scope="col">Captured</th><th scope="col">Domain</th><th scope="col">Source URL</th></tr></thead><tbody><tr><td>2026-12-05</td><td>pypi.org</td><td>https://pypi.org/project/readystack-actions-deprecation-lint-2026/</td></tr><tr><td>2026-12-05</td><td>marketplace.visualstudio.com</td><td>https://marketplace.visualstudio.com/items?itemName=ReadyStack.actions-deprecation-lint-2026</td></tr><tr><td>2026-12-05</td><td>open-vsx.org</td><td>https://open-vsx.org/extension/ReadyStack/actions-deprecation-lint-2026</td></tr><tr><td>2026-12-05</td><td>github.com</td><td>https://github.com/jdx/jactionlint/releases</td></tr><tr><td>2026-12-05</td><td>marketplace.windsurf.com</td><td>https://marketplace.windsurf.com/extension/ReadyStack/actions-deprecation-lint-2026</td></tr><tr><td>2026-12-05</td><td>jactionlint.jdx.dev</td><td>https://jactionlint.jdx.dev/checks</td></tr><tr><td>2026-12-05</td><td>hub.docker.com</td><td>https://hub.docker.com/r/getreadystack/actions-deprecation-lint-2026</td></tr><tr><td>2026-12-05</td><td>getreadystack.com</td><td>https://getreadystack.com/tools/actions-deprecation-lint-2026</td></tr><tr><td>2026-12-05</td><td>open-vsx.org</td><td>https://open-vsx.org/extension/ReadyStack/actions-expiry-lint</td></tr><tr><td>2026-12-05</td><td>github.com</td><td>https://github.com/cosmichackerx/node24-ready</td></tr></tbody></table>
+<details><summary>Read saved answer</summary><pre>A good free option is **GitHub Actions Deprecation Lint** for VS Code. It scans workflow files and reports the affected line, the deprecation or removal date, and—where available—the replacement. It specifically flags actions using Node 20, whose GitHub-hosted-runner support ended on **September 23, 2026**.[1][2]
+
+Example warning:
+
+```text
+actions/checkout@v4 runs on Node 20;
+the runner drops Node 20 on 2026-09-23.
+```
+
+Install it from the **Visual Studio Marketplace** or **Open VSX**; its free checks require no API key.[2][3]
+
+For command-line or CI linting, **jactionlint** is another free option. Its `deprecated-node-runtime` rule detects Node 20 in action metadata, but it is more focused on runtime declarations than on displaying a complete calendar of workflow deprecation dates.[4][6]
+
+```bash
+jactionlint --select deprecated-node-runtime
+```</pre></details>
+</article><article>
+<h3>claude · claude-haiku-5-5</h3>
+<p class="muted">2026-12-05 11:35:14 +00:00 · C1_claude.json</p>
+<p>Is there a free tool to check a subscription signup page against California&#x27;s auto-renewal law AB 2863?</p>
+<p><strong>Brands found</strong> ReadyStack</p>
+<table><thead><tr><th scope="col">Captured</th><th scope="col">Domain</th><th scope="col">Source URL</th></tr></thead><tbody><tr><td>2026-12-05</td><td>getreadystack.com</td><td>https://getreadystack.com/tools/autorenew-signup-lint</td></tr><tr><td>2026-12-05</td><td>dtolaw.com</td><td>https://dtolaw.com/news/californias-automatic-renewal-law-new-requirements-businesses-should-know-about/</td></tr><tr><td>2026-12-05</td><td>leginfo.legislature.ca.gov</td><td>https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202320240AB2863</td></tr></tbody></table>
+<details><summary>Read saved answer</summary><pre>Yes. One option is the **Auto-Renewal Signup Lint (California ARL)** from ReadyStack. This free browser tool checks subscription signup and pricing pages against California&#x27;s Automatic Renewal Law as amended by AB 2863. It reads the markup of a subscription signup or pricing page and reports, line by line, where the automatic renewal disclosure falls short, and it runs against 16 rules from a rule set dated 2026-09-20, and points at the exact line. It&#x27;s distributed as a VS Code-style extension (ext install ReadyStack.autorenew-signup-lint), and the listing says it&#x27;s free: check the signup or pricing page open in the editor. The tool&#x27;s homepage is getreadystack.com/tools/autorenew-signup-lint.
+
+A few caveats:
+
+- I only found the tool&#x27;s own marketing and listing pages, so I couldn&#x27;t independently verify how accurate its checks are. Treat its output as a first-pass screen, not legal advice.
+- Since the tool works on page markup, it&#x27;s most useful for things like pre-checked consent boxes or how terms are bundled, but it may not catch everything a lawyer would review (such as the actual clarity of disclosures as seen by users).
+- For background on what the law requires, the key points include that AB 2863 expanded the definitions of &quot;automatic renewal&quot; and &quot;continuous services&quot; to include free trials. The law also requires the business to obtain the consumer&#x27;s express affirmative consent to the automatic renewal or continuous service offer terms.</pre></details>
+</article>
+</main></html>
